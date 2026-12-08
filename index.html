@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Cobra Quest — 2D Desert Sprite Platformer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="arcade-shell">
+    <header class="game-header">
+      <div class="title-group">
+        <h1>RED COBRA QUEST</h1>
+        <p class="subtitle">Dodge pits &amp; crimson cobras, collect gold coins beneath the Pyramids &amp; Sphinxes</p>
+      </div>
+      <div class="header-actions">
+        <button id="btn-mode" class="ui-btn" type="button" title="Switch between 3-Stage Adventure and Endless Desert">Mode: Adventure</button>
+        <button id="btn-mute" class="ui-btn" type="button" title="Toggle Retro Sound Effects (M)">Sound: ON</button>
+        <button id="btn-restart" class="ui-btn primary" type="button" title="Restart Game (R)">Restart</button>
+      </div>
+    </header>
+
+    <main class="stage-frame">
+      <canvas id="game-canvas" width="960" height="540" aria-label="Red Cobra Quest 2D Game Canvas"></canvas>
+
+      <div id="touch-controls" class="touch-controls" aria-label="On-screen game controls">
+        <div class="touch-left">
+          <button id="touch-left" class="touch-btn" type="button" aria-label="Move Left">&#9664;</button>
+          <button id="touch-right" class="touch-btn" type="button" aria-label="Move Right">&#9654;</button>
+        </div>
+        <div class="touch-right">
+          <button id="touch-jump" class="touch-btn jump" type="button" aria-label="Jump">JUMP</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="controls-bar">
+      <span><kbd>A</kbd> / <kbd>D</kbd> or <kbd>&#8592;</kbd> / <kbd>&#8594;</kbd> Move</span>
+      <span><kbd>W</kbd> / <kbd>&#8593;</kbd> / <kbd>Space</kbd> Jump (hold for higher jump)</span>
+      <span>Stomp on Red Cobras from above!</span>
+      <span><kbd>P</kbd> Pause</span>
+      <span><kbd>M</kbd> Mute</span>
+      <span><kbd>R</kbd> Restart</span>
+    </footer>
+  </div>
+
+  <script src="sprites.js"></script>
+  <script src="audio.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
